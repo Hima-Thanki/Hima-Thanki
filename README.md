@@ -4,15 +4,17 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&pause=1500&color=36BCF7&center=true&vCenter=true&width=650&height=35&lines=Building+digital+solutions+through+technology;Turning+ideas+into+practical+solutions;Creating+modern+web+experiences" alt="Animated introduction"/>
 </p>
+<p align="center">
+  🌱 Exploring Full-Stack Development 🌱
+</p>
+<p align="center">
+  ✨ Learning • Building • Growing ✨
+</p>
 
 ### 🛠️ Languages, Technologies & Tools
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,php,wordpress,mysql,git,github,vscode,ps,ai&perline=11"/>
-</p>
-
-<p align="center">
-  🌱 Currently Exploring: TypeScript • React • Node.js
 </p>
 
 ---
@@ -23,9 +25,3 @@
   <img width="57%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hima-Thanki&theme=tokyonight"/>
   <img width="41%" src="https://github-readme-streak-stats.herokuapp.com/?user=Hima-Thanki&theme=tokyonight&hide_border=true"/>
 </div>
-
----
-
-<p align="center">
-  ✨ Learning • Building • Growing
-</p>
